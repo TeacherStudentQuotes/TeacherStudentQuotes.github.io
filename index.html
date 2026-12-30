@@ -2400,7 +2400,7 @@ function closeFilter() {
 
 
 function studentInfo(name) {
-  for (const [cls, list] of [[1, students[1]], [2, students[2]]]) {
+  for (const [cls, list] of Object.entries(students)) {
     for (const entry of list) {
       for (const num in entry) {
         if (entry[num] === name) return { cls, num };

@@ -1,4 +1,4 @@
-const CACHE = 'tsq-1f9684046e';
+const CACHE = 'tsq-cd08de38ed';
 const CORE = [
   '.',
   'index.html',
